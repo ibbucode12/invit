@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Wedding of S. Sameera &amp; N. Malik</title>
+    <meta name="description" content="Mr. Janab Sadhik Sahib Family cordially invites you and your family to grace the auspicious occasion of the Nikah &amp; Valima of S. Sameera and N. Malik on Sunday, 27th December 2026.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&family=Amiri:ital@0;1&display=swap"
+        rel="stylesheet">
+
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/favicon.png">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Particle Background -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- Cover Page -->
+    <div id="cover-page" class="cover-page">
+        <!-- Top Ornament (Calligraphy) -->
+        <div class="envelope-top-ornament">
+            <svg width="400" height="80" viewBox="0 0 400 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <!-- Decorative Flourishes -->
+                <path d="M 40 45 Q 80 15 120 45 T 160 45" stroke="var(--gold)" stroke-width="1" fill="none"
+                    opacity="0.6" />
+                <path d="M 360 45 Q 320 15 280 45 T 240 45" stroke="var(--gold)" stroke-width="1" fill="none"
+                    opacity="0.6" />
+                <circle cx="40" cy="45" r="2" fill="var(--gold)" opacity="0.6" />
+                <circle cx="360" cy="45" r="2" fill="var(--gold)" opacity="0.6" />
+
+                <!-- Full Calligraphy -->
+                <text x="200" y="52" font-family="'Amiri', serif" font-size="32" fill="var(--navy-mid)"
+                    text-anchor="middle">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</text>
+            </svg>
+        </div>
+
+        <div class="cover-content">
+            <h4 class="cover-pre-title-script">Mr. Janab Sadhik Sahib Family Invites</h4>
+
+            <div class="logo-wrapper">
+                <div class="logo-circle-ornament">
+                    <span class="logo-initials">S&amp;M</span>
+                </div>
+            </div>
+
+            <div class="elegant-names-script">
+                Sameera &amp; Malik
+            </div>
+
+            <button id="view-invitation-btn" class="view-btn-simple">
+                View Invitation <i class="fas fa-long-arrow-alt-right"></i>
+            </button>
+        </div>
+
+        <!-- Bottom Ornament -->
+        <div class="envelope-bottom-ornament">
+            <svg width="100%" height="40" viewBox="0 0 800 40" preserveAspectRatio="none">
+                <path d="M 0 20 L 350 20 Q 400 0 450 20 L 800 20" stroke="var(--navy-mid)" stroke-width="1" fill="none"
+                    opacity="0.5" />
+                <circle cx="400" cy="20" r="4" fill="var(--gold)" />
+                <circle cx="400" cy="20" r="1.5" fill="var(--navy-deep)" />
+            </svg>
+        </div>
+    </div>
+
+    <!-- Main Content Container (Hidden initially) -->
+    <div id="main-content" class="main-content hidden">
+
+        <!-- Section: Home -->
+        <section id="home" class="hero section">
+            <h2 class="hero-title reveal-up">Wedding Invitation</h2>
+
+            <div class="hero-image-wrapper reveal-zoom" style="transition-delay: 0.2s;">
+                <img src="images/couple.png" alt="Couple Illustration" class="circle-illustration">
+            </div>
+
+            <h1 class="couple-names reveal-up" style="transition-delay: 0.4s;">S. Sameera &amp; N. Malik</h1>
+            <p class="wedding-date reveal-up gold-text" style="transition-delay: 0.6s; margin-bottom: 0.8rem;">SUNDAY • 27 DECEMBER 2026</p>
+            <div class="hijri-badge reveal-up" style="transition-delay: 0.7s; margin-bottom: 2.5rem;">17TH RAJAB, 1448 HIJRI</div>
+
+            <div class="reveal-up" style="transition-delay: 0.8s; margin-bottom: 2rem;">
+                <a href="https://www.google.com/calendar/render?action=TEMPLATE&text=The+Wedding+of+Sameera+and+Malik&dates=20261227T060000Z/20261227T103000Z&details=Nikah+with+Valima+(Reception)+of+S.+Sameera+and+N.+Malik&location=Masjid+E+Khader+Shahi%2C+Kanar+Masjid+Street%2C+Saidapet%2C+Vellore+-+12&sf=true&output=xml"
+                    target="_blank" class="btn-primary">
+                    <i class="far fa-calendar-plus" style="margin-right: 8px;"></i> Save The Date
+                </a>
+            </div>
+
+        </section>
+
+        <!-- Section: Greeting & Couple -->
+        <section id="bride" class="couple-section section">
+            <div class="glass-panel text-center reveal-up" style="max-width: 900px; margin-bottom: 3rem; width: 100%;">
+                <h2 class="arabic-text">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</h2>
+                <p class="arabic-subtext">In the Name of Allah, the Most Gracious, the Most Merciful</p>
+                <h3 class="family-invitation">Mr. Janab Sadhik Sahib Family</h3>
+                <p class="greeting-desc">Cordially invite you and your family to grace the auspicious occasion of the Nikah &amp; Valima ceremony of</p>
+            </div>
+
+            <div class="couple-grid">
+                <div class="person-card glass-panel reveal-left">
+                    <img src="images/bride.png" alt="Bride Illustration" class="circle-illustration">
+                    <h2 class="person-name">S. Sameera</h2>
+                    <p class="person-title">&nbsp;</p>
+                    <div class="person-details">
+                        <p class="person-relation"><strong>D/o.</strong> Sadhik Sahab</p>
+                        <p class="person-relation"><strong>Grand D/o.</strong> Late Sirajeedin Sahab</p>
+                        <p class="person-address">
+                            <i class="fas fa-map-marker-alt" style="color: var(--gold); margin-right: 4px;"></i>
+                            #31/19, Kasim Kumudhan Street, Saidapet, Vellore - 12.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="and-symbol reveal-zoom">&amp;</div>
+
+                <div class="person-card glass-panel reveal-right">
+                    <img src="images/groom.png" alt="Groom Illustration" class="circle-illustration">
+                    <h2 class="person-name">N. Malik</h2>
+                    <p class="person-title">B.Sc.</p>
+                    <div class="person-details">
+                        <p class="person-relation"><strong>S/o.</strong> Late Janab K. Nawaz Sahab</p>
+                        <p class="person-relation"><strong>Grand S/o.</strong> Late Janab Syed Khadar Sahab</p>
+                        <p class="person-address">
+                            <i class="fas fa-map-marker-alt" style="color: var(--gold); margin-right: 4px;"></i>
+                            #64, Kasim Kumundhan Street, Saidapet, Vellore - 12.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Quote -->
+        <section id="quote" class="quote-section section">
+            <div class="glass-panel reveal-zoom" style="width: 100%;">
+                <h3 class="quote-title"><i class="fas fa-star"
+                        style="font-size: 0.8rem; vertical-align: middle; margin-right: 10px;"></i> Allah Subhanahu Wa
+                    Ta'ala Says <i class="fas fa-star"
+                        style="font-size: 0.8rem; vertical-align: middle; margin-left: 10px;"></i></h3>
+                <p class="arabic-quote">وَمِنْ ءَايَـٰتِهِۦٓ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَٰجًۭا
+                    لِّتَسْكُنُوٓا۟ إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةًۭ وَرَحْمَةً ۚ إِنَّ فِى ذَٰلِكَ
+                    لَـَٔايَـٰتٍۢ لِّقَوْمٍۢ يَتَفَكَّرُونَ </p>
+                <p class="english-translation">"And among His signs is that He created for you mates from among
+                    yourselves so that you may find tranquility in them; and He placed between you affection and mercy.
+                    Indeed in that are signs for a people who reflect."</p>
+                <p class="surah-ref">— Quran (Ar-Rum 30:21) —</p>
+            </div>
+        </section>
+
+        <!-- Section: Events -->
+        <section id="date" class="events-section section">
+            <h3 class="events-title reveal-up">Happy Moments</h3>
+
+            <div class="timer-container reveal-up">
+                <div class="time-circle">
+                    <span id="days" class="number">00</span>
+                    <span class="label">Days</span>
+                </div>
+                <div class="time-circle">
+                    <span id="hours" class="number">00</span>
+                    <span class="label">Hours</span>
+                </div>
+                <div class="time-circle">
+                    <span id="minutes" class="number">00</span>
+                    <span class="label">Mins</span>
+                </div>
+                <div class="time-circle">
+                    <span id="seconds" class="number">00</span>
+                    <span class="label">Secs</span>
+                </div>
+            </div>
+
+            <div class="text-center reveal-up" style="margin-top: 1rem; margin-bottom: 2.5rem;">
+                <h3 class="events-title" style="font-size: 2.5rem; margin-bottom: 0.5rem;">In Sha Allah</h3>
+                <div class="hijri-badge">Sunday, 27th December 2026 &bull; 17th Rajab, 1448 Hijri</div>
+            </div>
+
+            <div class="events-grid">
+                <div class="event-card glass-panel reveal-left">
+                    <i class="fas fa-ring event-icon"></i>
+                    <h4 class="event-name">Nikah with Valima</h4>
+                    <p class="event-time"><i class="far fa-clock gold-text" style="margin-right: 8px;"></i> At 11:30 AM Sharp</p>
+                    <p class="event-location">Masjid E Khader Shahi,<br>Kanar Masjid Street, Saidapet, Vellore - 12.</p>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Masjid+E+Khader+Shahi+Kanar+Masjid+Street+Saidapet+Vellore" target="_blank" class="btn-location">
+                        <i class="fas fa-map-marker-alt" style="margin-right: 6px;"></i> View Map
+                    </a>
+                </div>
+
+                <div class="event-card glass-panel reveal-right">
+                    <i class="fas fa-utensils event-icon"></i>
+                    <h4 class="event-name">Valima Lunch</h4>
+                    <p class="event-time"><i class="far fa-calendar-check gold-text" style="margin-right: 8px;"></i> Thereafter Nikkah (Lunch)</p>
+                    <p class="event-location">P.M.S. Salammal Kalyana Mandapam,<br>Saidapet, Vellore - 12.</p>
+                    <a href="https://www.google.com/maps/search/?api=1&query=P.M.S.+Salammal+Kalyana+Mandapam+Saidapet+Vellore" target="_blank" class="btn-location">
+                        <i class="fas fa-map-marker-alt" style="margin-right: 6px;"></i> View Map
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Best Wishes -->
+        <section id="compliments" class="compliments-section section">
+            <div class="glass-panel text-center reveal-up" style="max-width: 800px; width: 100%;">
+                <h3 class="events-title" style="font-size: 2.2rem; margin-bottom: 2.5rem;">With Best Compliments From</h3>
+                <div class="compliments-grid">
+                    <div class="compliment-item">
+                        <p class="compliment-name">Nadeem</p>
+                    </div>
+                    <div class="compliment-item">
+                        <p class="compliment-name">Abdullah</p>
+                    </div>
+                    <div class="compliment-item">
+                        <p class="compliment-name">Shakeel Ahamd</p>
+                    </div>
+                    <div class="compliment-item">
+                        <p class="compliment-name">Nasir Shahab</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer section">
+            <div class="glass-panel text-center reveal-up" style="max-width: 700px; padding: 3rem; width: 100%;">
+                <p class="footer-desc">Your esteemed presence is sincerely requested, and we look forward to sharing
+                    this special day with you and your family.</p>
+                <h3 class="arabic-text footer-alhamdulillah gold-gradient-text" style="font-size: 4rem;">اَلْحَمْدُ
+                    لِلّٰهِ رَبِّ الْعٰلَمِيْنَۙ</h3>
+                <div class="couple-names" style="font-size: 2.5rem; margin-top: 1rem;">S. Sameera &amp; N. Malik</div>
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- Fixed Bottom Navigation -->
+    <nav class="bottom-nav">
+        <a href="#home" class="nav-item active">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+        </a>
+        <a href="#bride" class="nav-item">
+            <i class="fas fa-heart"></i>
+            <span>Couple</span>
+        </a>
+        <a href="#date" class="nav-item">
+            <i class="far fa-calendar-check"></i>
+            <span>Events</span>
+        </a>
+    </nav>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
